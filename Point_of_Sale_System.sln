@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Point_of_Sale_System", "Point_of_Sale_System\Point_of_Sale_System.csproj", "{52D44C00-DC2A-4103-8470-0F8CB9859623}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52D44C00-DC2A-4103-8470-0F8CB9859623}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52D44C00-DC2A-4103-8470-0F8CB9859623}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52D44C00-DC2A-4103-8470-0F8CB9859623}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52D44C00-DC2A-4103-8470-0F8CB9859623}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {913CD884-E457-4026-80C2-519727D2E712}
+	EndGlobalSection
+EndGlobal
